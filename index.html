@@ -270,12 +270,12 @@ footer .small{margin-top:40px;padding-top:18px;border-top:2px solid #16120f;font
 <script>
 {
 const events=[
-  {d:"2026-12-05",t:"Congreso de jóvenes «EL NOMBRE»",p:"9:30 AM · Enseñanza, adoración. Trae a alguien."},
-  {d:"2026-12-06",t:"Servicio dominical",p:"10 AM · Alabanza, mensaje y desayuno al final."}
+  {d:"2026-12-05",t:"Congreso de jóvenes «EL NOMBRE»",p:"9:30 AM · Enseñanza, adoración. Trae a alguien.",u:"https://docs.google.com/forms/d/e/1FAIpQLSeJygUDiyz8Q8xZt5sUc4nWAzktPqXBQ9QfYG6W_DGElICjng/viewform"},
+  {d:"2026-12-06",t:"Servicio dominical",p:"10 AM · Alabanza, mensaje y desayuno al final.",u:"https://www.facebook.com/CentroCristianoZumpango"}
 ];
 const M=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const W=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
-document.getElementById("events").innerHTML=events.map(e=>{const x=new Date(e.d+"T12:00");return `<li><div class="date"><b>${x.getDate()}</b><span>${M[x.getMonth()]}</span></div><div><h3>${e.t}</h3><p>${W[x.getDay()]} · ${e.p}</p></div><a class="btn" href="#oracion">Me apunto</a></li>`}).join("");
+document.getElementById("events").innerHTML=events.map(e=>{const x=new Date(e.d+"T12:00");return `<li><div class="date"><b>${x.getDate()}</b><span>${M[x.getMonth()]}</span></div><div><h3>${e.t}</h3><p>${W[x.getDay()]} · ${e.p}</p></div><a class="btn" href="${e.u}" target="_blank" rel="noopener">Me apunto</a></li>`}).join("");
 
 const posts=[
   {t:"No tienes que tenerlo todo resuelto",m:"Mensaje en video",p:"Lo que aprendimos sobre la ansiedad, el futuro y confiar en Dios cuando no ves el camino.",c:["#ff3d2e","#ffd23f"]}
